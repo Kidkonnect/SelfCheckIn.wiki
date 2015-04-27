@@ -9,3 +9,10 @@ Code for the RFID and NFC embedded boards for Kidkonnect self/automated check in
 
 # Wire diagram
 From the Adafruit PN532 to the Arduino Pro Micro 
+![](https://github.com/Kidkonnect/SelfCheckIn/blob/master/WikiImages/selfcheckin.jpg)
+
+# Pictures
+![](https://github.com/Kidkonnect/SelfCheckIn/blob/master/WikiImages/Adafruit%20PN532%20Front.jpg)
+![](https://github.com/Kidkonnect/SelfCheckIn/blob/master/WikiImages/Adafruit%20PN532%20Front2.jpg)
+![](https://github.com/Kidkonnect/SelfCheckIn/blob/master/WikiImages/Pro%20Micro%20Front.jpg)
+![](https://github.com/Kidkonnect/SelfCheckIn/blob/master/WikiImages/Pro%20Micro%20Front2.jpg)
