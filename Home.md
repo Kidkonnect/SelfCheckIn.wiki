@@ -1,7 +1,7 @@
 Welcome to the SelfCheckIn wiki!
 
 # Build of Materials #
-* 1 - Adafruit PN532[1] (includes header)
+* 1 - Adafruit PN532 (includes header)[1]
 * 1 - Arduino Pro Micro[2]
 * 4 inches of wire for Power and Ground
 * 1 - MiFare Ultralight card[3]
