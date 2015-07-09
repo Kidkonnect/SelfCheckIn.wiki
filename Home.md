@@ -5,9 +5,9 @@ Welcome to the SelfCheckIn wiki!
 * 1 - Arduino Pro Micro[2]
 * 4 inches of wire for Power and Ground
 * 1 - MiFare Ultralight card[3]
-[1]http://www.amazon.com/gp/product/B00IQY2P82
-[2]http://www.amazon.com/Gikfun-Leonardo-ATmega32U4-Arduino-Bootloader/dp/B00Q9YBEX8/ref=sr_1_1
-[3]http://www.amazon.com/gp/product/B00NJ6L0F6
+* [1]http://www.amazon.com/gp/product/B00IQY2P82
+* [2]http://www.amazon.com/Gikfun-Leonardo-ATmega32U4-Arduino-Bootloader/dp/B00Q9YBEX8/ref=sr_1_1
+* [3]http://www.amazon.com/gp/product/B00NJ6L0F6
 
 Code for the RFID and NFC embedded boards for Kidkonnect self/automated check in. 
 
